@@ -1,0 +1,6 @@
+{
+  "name": "MintStep",
+  "description": "MintStep: Track Smarter. Learn Faster. Grow Wealthier. Track financial operating system combining accounting, inventory, personal/business dashboard, AI coaching, community, and short-form finance videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
